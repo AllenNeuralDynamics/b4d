@@ -7,7 +7,7 @@ authors:
     given-names: Adam
     affiliation: Allen Institute for Neural Dynamics
 version: 0.1.0
-doi: 10.5281/zenodo.XXXXXXX
+doi: 10.5281/zenodo.24736189
 license: MIT
 repository-code: "https://github.com/AllenNeuralDynamics/b4d"
 keywords:

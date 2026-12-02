@@ -1,6 +1,6 @@
 # B4D
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-blue)](https://doi.org/10.5281/zenodo.XXXXXXX) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](b4d/pyproject.toml) [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](#install) [![CUDA optional](https://img.shields.io/badge/CUDA-optional-76b900)](b4d/README.md#gpu-encoder) [![OME-Zarr v3](https://img.shields.io/badge/OME--Zarr-v3-orange)](b4d/README.md#native-zarr-writer) [![Cite](https://img.shields.io/badge/cite-CITATION.cff-informational)](CITATION.cff)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24736189-blue)](https://doi.org/10.5281/zenodo.24736189) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](b4d/pyproject.toml) [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](#install) [![CUDA optional](https://img.shields.io/badge/CUDA-optional-76b900)](b4d/README.md#gpu-encoder) [![OME-Zarr v3](https://img.shields.io/badge/OME--Zarr-v3-orange)](b4d/README.md#native-zarr-writer) [![Cite](https://img.shields.io/badge/cite-CITATION.cff-informational)](CITATION.cff)
 
 B4D compresses images from scientific cameras within the noise limit: the information it discards lies inside the
 noise the camera itself records, so every reconstructed pixel stays within half a standard deviation of its own noise.
@@ -145,7 +145,7 @@ to the codec that alters a single byte fails there. Each camera driver has its o
 
 ## Citing
 
-If you use b4d, please cite it as given in [CITATION.cff](CITATION.cff) (DOI [10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)), together with B3D: Balázs B, Deschamps J, Albert M, Ries J,
+If you use b4d, please cite it as given in [CITATION.cff](CITATION.cff) (DOI [10.5281/zenodo.24736189](https://doi.org/10.5281/zenodo.24736189)), together with B3D: Balázs B, Deschamps J, Albert M, Ries J,
 Hufnagel L. A real-time compression library for microscopy images. bioRxiv 164624 (2017).
 doi:[10.1101/164624](https://doi.org/10.1101/164624).
 

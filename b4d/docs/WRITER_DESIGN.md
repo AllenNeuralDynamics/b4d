@@ -747,6 +747,6 @@ core, 53.5 GB/s encode and 84.0 GB/s decode at 128 cores.
 
 ## Citing
 
-If you use b4d, please cite it as given in [CITATION.cff](../../CITATION.cff) (DOI [10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)), together with B3D: Balázs B, Deschamps J, Albert M, Ries J,
+If you use b4d, please cite it as given in [CITATION.cff](../../CITATION.cff) (DOI [10.5281/zenodo.24736189](https://doi.org/10.5281/zenodo.24736189)), together with B3D: Balázs B, Deschamps J, Albert M, Ries J,
 Hufnagel L. A real-time compression library for microscopy images. bioRxiv 164624 (2017).
 doi:[10.1101/164624](https://doi.org/10.1101/164624).
